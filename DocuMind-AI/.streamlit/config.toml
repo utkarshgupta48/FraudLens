@@ -1,9 +1,0 @@
-# Put this file at  .streamlit/config.toml  (next to app.py).
-# It makes Streamlit's own widgets (toggle, focus rings) match the palette.
-[theme]
-base = "dark"
-primaryColor = "#000000"
-backgroundColor = "#0f1115"
-secondaryBackgroundColor = "#891e28"
-textColor = "#e8e9ed"
-font = "sans serif"
