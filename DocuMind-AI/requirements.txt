@@ -1,0 +1,10 @@
+streamlit
+python-dotenv
+groq
+boto3
+pymupdf
+fastapi
+uvicorn
+python-multipart
+requests
+pytest
